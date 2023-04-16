@@ -11,7 +11,7 @@ Article description of the SPI - https://docs.oracle.com/javase/tutorial/sound/S
 
 BufferedImage - https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html
 
-Image – Input/Output https://docs.oracle.com/javase/7/docs/api/javax/imageio/ImageIO.html
+Image - Input/Output https://docs.oracle.com/javase/7/docs/api/javax/imageio/ImageIO.html
 
 JFrame - https://docs.oracle.com/javase/7/docs/api/javax/swing/JFrame.html
 
