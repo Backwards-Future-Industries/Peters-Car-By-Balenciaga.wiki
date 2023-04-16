@@ -5,9 +5,9 @@
 
 Service-Loader - https://docs.oracle.com/javase/9/docs/api/java/util/ServiceLoader.html
 
-SPI – Service provider interface https://docs.oracle.com/javase/tutorial/ext/basics/spi.html
+SPI Service provider interface - https://docs.oracle.com/javase/tutorial/ext/basics/spi.html
 
-Article – description of the SPI https://docs.oracle.com/javase/tutorial/sound/SPI-intro.html
+Article description of the SPI - https://docs.oracle.com/javase/tutorial/sound/SPI-intro.html
 
 BufferedImage - https://docs.oracle.com/javase/7/docs/api/java/awt/image/BufferedImage.html
 
