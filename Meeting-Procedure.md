@@ -2,7 +2,7 @@
     - [ ] Status of sprint
     - [ ] What problems have people run into
     - [ ] Eventuelt spørgsmål til resten af gruppen
-    - [ ] Update all issues that have been worked on inregards to what heading they need to be under in youtrack
+    - [ ] Update all issues that have been worked on inregards to what heading they need to be under in Jira
 <br> 
 
 - End of meeting assign task to group members
