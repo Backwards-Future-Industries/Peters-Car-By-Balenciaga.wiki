@@ -22,3 +22,5 @@ Graphics2D - https://docs.oracle.com/javase/7/docs/api/java/awt/Graphics2D.html
 ## Piskel - tool for pixel map
 
 https://www.piskelapp.com/p/create/sprite
+
+Modul-info file decleration - https://www.oracle.com/corporate/features/understanding-java-9-modules.html
